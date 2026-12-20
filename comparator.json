@@ -1,0 +1,6 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": ["Tribonacci.numeral_weights", "Tribonacci.exact_first_33", "Tribonacci.strict_drop"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}
