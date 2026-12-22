@@ -1,0 +1,26 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Ranbaixin"
+    }
+  ],
+  "description": "For every integer base k >= 2 and budget m >= 1, there is a binary-output generator with at most m states for which every correct partial deterministic factor-equality automaton needs at least m squared states. For the same generator and m >= 2 it also needs strictly more states than the order of any permutation of m letters. Inputs are synchronous, padded and read most significant digit first.",
+  "keywords": [
+    "Lean 4",
+    "discrete mathematics",
+    "formal verification"
+  ],
+  "language": "eng",
+  "license": "mit",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/a1b3b43518e3854410e6395f62e6b143078d0b93/results/factor-lower",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    }
+  ],
+  "title": "Fixed-base factor comparison beyond the maximum order of a permutation",
+  "upload_type": "software",
+  "version": "5.5.0-rc.3b8f64b86b"
+}

@@ -1,0 +1,14 @@
+{
+  "challenge_module": "OrderChallenge",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solution_module": "FactorOrder",
+  "theorem_names": [
+    "FactorBound.Unanimity.lcm_lower",
+    "FactorBound.Unanimity.phase_lower",
+    "FactorBound.above_landau"
+  ]
+}

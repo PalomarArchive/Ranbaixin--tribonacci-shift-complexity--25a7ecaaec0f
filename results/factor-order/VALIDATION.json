@@ -1,0 +1,67 @@
+{
+  "axioms": [
+    "'FactorBound.Unanimity.lcm_lower' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'FactorBound.Unanimity.phase_lower' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'FactorBound.above_landau' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "checks": [
+    "clean build",
+    "leanchecker per module",
+    "Comparator",
+    "con-ron --verified",
+    "NanoDa",
+    "Lean kernel",
+    "axiom audit",
+    "changed signatures rejected"
+  ],
+  "con_ron_declarations": 9039,
+  "local_receipt_sha256": "7d7cc1e0951599cfab8773e0f987d265883c8dc988d91c1fac58618e601e9558",
+  "modules": [
+    "FactorialInput",
+    "PeriodTest",
+    "WheelTree",
+    "WheelProbe",
+    "WheelBound",
+    "WheelBoxes",
+    "WheelMark",
+    "PhaseBound",
+    "Reset",
+    "WheelBudget",
+    "WheelMaximum",
+    "Cost",
+    "FactorOrder"
+  ],
+  "negative": "Three negative tests change the lcm bound, phase multiplier and square bound respectively. Each application of the original theorem to the altered type fails. These are signature checks. A different proof can establish the first strengthened claim.",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "proof_inputs": {
+    "Cost.lean": "f9529f4882f0a5ca4693dc09175708890eb243c86f6d3df4659ca759a9195240",
+    "FactorOrder.lean": "9498c3013d5b5ede83e858529b3f2bc90fc5b6f20e34129994f59c93c266f738",
+    "FactorialInput.lean": "2794c03b9277076ee2411f3b553bae6694e715ef5892743eaf30c76e73771f9b",
+    "OrderChallenge.lean": "8f1b946b29a08c4343d193cadc831664259aa357358094f0a747a107648f863f",
+    "PeriodTest.lean": "f28d42a53e0bed935763719c277244089f0ed9ea9b3adf52960a73459140777a",
+    "PhaseBound.lean": "b8a0e4dcd6124af661c3e1d47182baf49ef057efc515df189d979d733f140d2b",
+    "Reset.lean": "8e8245d8a25b7ea79dc46330639484a55b24065c745f8cec8c2750ec68cd6f93",
+    "WheelBound.lean": "cb7ee277ef61d5bfb6b2ad4ea9b20820a4320c71402231bc9be5bbe6e626bf82",
+    "WheelBoxes.lean": "26b8a6ca5f8fe810125b216b11c9d51b91998b8c1822b5c8ff0a9b8dfe3b8eb3",
+    "WheelBudget.lean": "2e48170c9d9e8c270df6ff6b0dd08025259bd3c27d69db8e71219b2e8f6a9b7f",
+    "WheelMark.lean": "e1e5e91f300279d5fcba55a52e97c02343037b3f1e5877cfd3f78f6eae63e3ec",
+    "WheelMaximum.lean": "3344e588253ab5f242c099cf367c77528b7ae09cc4db8879c45a6d86056a9c32",
+    "WheelProbe.lean": "0cf2bc35a37adaefa9e81b088c9e708e77e468ed2500f8bdcafed1693a0a6d8c",
+    "WheelTree.lean": "8e2eadfc7fb7c77dafb9592b74e2f66f6cf23a01523fdd55960bf09a8cdc1ed0",
+    "comparator.json": "957ff8a9345846ce9b1f5722890c54eabda307fbc676db03fab29090cb40ec79",
+    "lake-manifest.json": "4433c10e8901ef58df7eebe3f65762ed5c4626362887e62655fe6e1cfdcb0061",
+    "lakefile.toml": "5283dea12b9db5e8d3deb403b9d007ae3c1643802dfed64760cfede8a0a64e4a",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "proof_inputs_sha256": "4c23ead8ba7e9752500e0cfd91a68e54e4d09a7ac7a500eb59300a88feb84925",
+  "roots": [
+    "FactorBound.Unanimity.lcm_lower",
+    "FactorBound.Unanimity.phase_lower",
+    "FactorBound.above_landau"
+  ],
+  "scope": "For every integer base k >= 2 and budget m >= 1, there is a binary-output generator with at most m states for which every correct partial deterministic factor-equality automaton needs at least m squared states. For the same generator and m >= 2 it also needs strictly more states than the order of any permutation of m letters. Inputs are synchronous, padded and read most significant digit first."
+}

@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+type: software
+message: Please cite this version using its title, author and version.
+title: Fixed-base factor comparison beyond the maximum order of a permutation
+abstract: For every integer base k >= 2 and budget m >= 1, there is a binary-output
+  generator with at most m states for which every correct partial deterministic factor-equality
+  automaton needs at least m squared states. For the same generator and m >= 2 it
+  also needs strictly more states than the order of any permutation of m letters.
+  Inputs are synchronous, padded and read most significant digit first.
+version: 5.5.0-rc.3b8f64b86b
+authors:
+- family-names: Ranbaixin
+license: MIT
+keywords:
+- Lean 4
+- discrete mathematics
+- formal verification
+references:
+- type: software
+  title: Lower bounds for comparing factors of automatic sequences
+  url: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/a1b3b43518e3854410e6395f62e6b143078d0b93/results/factor-lower
+  authors:
+  - family-names: Ranbaixin
