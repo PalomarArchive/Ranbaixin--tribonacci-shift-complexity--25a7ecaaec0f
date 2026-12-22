@@ -1,0 +1,15 @@
+{
+  "challenge_module": "PointChallenge",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solution_module": "PointSolution",
+  "theorem_names": [
+    "Multinacci.CanonicalPoint.complete",
+    "Multinacci.CanonicalPoint.same_budget",
+    "Multinacci.CanonicalPoint.full_bound",
+    "Multinacci.CanonicalPoint.inclusive"
+  ]
+}

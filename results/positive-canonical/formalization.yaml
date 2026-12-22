@@ -1,0 +1,71 @@
+version: v0.4
+project:
+  name: Positive canonical inputs preserve the state complexity of shifted d-bonacci
+    words
+  description: For every integer d ≥ 2 and shift s ≥ 0, consider partial output machines
+    reading binary digits most significant first. Correctness only on words beginning
+    with 1 and avoiding d consecutive ones has the same feasible state counts as correctness
+    on all legal words, including padding and the empty word, with rejection of all
+    illegal words. One may change the initial state and delete some transitions on
+    1 while preserving the state set, outputs and all transitions on 0. If L(k) sums
+    the first k digit weights, n ≥ d + (d−1)k for s ≥ L(k), and n ≥ d + (d−1)(k+1)
+    for s > L(k).
+  authors:
+  - Ranbaixin
+  responsible_maintainers:
+  - Ranbaixin
+  license: MIT
+classification:
+  arxiv:
+  - cs.FL
+  - math.CO
+  msc2020:
+  - 68Q45
+  - 68R15
+sources:
+- title: State lower bounds for positive shifts of d-bonacci words
+  type: other
+  relationship: adapts
+  id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/799bb94c8b328742e587af421b0512d4c7c12bcc
+  authors:
+  - Ranbaixin
+  note: The cited project supplies the all-input bound. The canonical-input theorem
+    is proved in the attached sources.
+- title: Exact minimal automata for shifted Tribonacci words
+  type: other
+  authors:
+  - Zixuan He
+  relationship: background
+  id: https://worldresearchstate.com/research/papers/WRS-P006010/v/1/
+  note: Theorem 1 and Section 3 give the factor signatures and an exact algorithm
+    on the padded domain with an undefined output for every illegal word. Only positive
+    canonical inputs constrain the machines in this project.
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI GPT-6 family
+    framework: OpenAI Codex
+    prompting_notes: Codex developed the common legal test and the state-preserving
+      conversion during review of the earlier product construction, and implemented
+      and tested the Lean proof.
+  - method: agent
+    models:
+    - DeepSeek Flash
+    - MiMo V2.6 Flash
+    - MiMo V2.6 Pro
+    prompting_notes: Earlier project-level mathematical investigations and checks.
+      No model output is an axiom.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex
+  notes: Separate Codex sessions and deterministic verification. No peer review is
+    claimed.
+fidelity:
+  divergences: We prove equivalence between correctness on positive canonical inputs
+    and the padded convention at each fixed state budget. The cited all-input bound
+    is used for the numerical corollaries.
+status:
+  notes: Compared roots are listed in comparator.json. This project includes the substantive
+    Lean development.

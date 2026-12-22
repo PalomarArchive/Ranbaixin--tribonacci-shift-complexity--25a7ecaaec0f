@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+type: software
+message: Please cite this version using its title, author and version.
+title: Positive canonical inputs preserve the state complexity of shifted d-bonacci
+  words
+abstract: For every integer d ≥ 2 and shift s ≥ 0, consider partial output machines
+  reading binary digits most significant first. Correctness only on words beginning
+  with 1 and avoiding d consecutive ones has the same feasible state counts as correctness
+  on all legal words, including padding and the empty word, with rejection of all
+  illegal words. One may change the initial state and delete some transitions on 1
+  while preserving the state set, outputs and all transitions on 0. If L(k) sums the
+  first k digit weights, n ≥ d + (d−1)k for s ≥ L(k), and n ≥ d + (d−1)(k+1) for s
+  > L(k).
+version: 5.3.3-rc.1e71f97454
+authors:
+- family-names: Ranbaixin
+license: MIT
+keywords:
+- Lean 4
+- discrete mathematics
+- formal verification
+references:
+- type: software
+  title: Source development for Positive canonical inputs preserve the state complexity
+    of shifted d-bonacci words
+  url: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/799bb94c8b328742e587af421b0512d4c7c12bcc
+  authors:
+  - family-names: Ranbaixin

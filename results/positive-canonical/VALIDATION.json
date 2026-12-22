@@ -1,0 +1,57 @@
+{
+  "axioms": [
+    "'Multinacci.CanonicalPoint.complete' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Multinacci.CanonicalPoint.same_budget' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Multinacci.CanonicalPoint.full_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Multinacci.CanonicalPoint.inclusive' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "checks": [
+    "clean Lean build",
+    "leanchecker per module",
+    "Comparator",
+    "con-ron --verified",
+    "NanoDa",
+    "Lean kernel",
+    "axiom audit",
+    "changed signature rejected"
+  ],
+  "con_ron_declarations": 4424,
+  "local_receipt_sha256": "9669768333c8a30d181a264d535bb56e4727570e9f28476807d022ce22c93940",
+  "modules": [
+    "MultinacciSpec",
+    "LayerBound",
+    "MultiCut",
+    "MultiGrowth",
+    "CanonicalPoint",
+    "Phase",
+    "PointSolution"
+  ],
+  "negative": "At zero shift and k = 0, try to use the inclusive d bound to deduce d + 1 by direct application.",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "proof_inputs": {
+    "CanonicalPoint.lean": "f0ff1951feaf82002d61c3c753254f039a7a562188b0a68e9c30306a2e4b8f22",
+    "LayerBound.lean": "894b9f563b5fdafcb27d851df76064ae6b8d3be42ff535d0be89810934d8f769",
+    "MultiCut.lean": "539aa26bf9638f69d13309fdb86df6f49f4f60bb76c5adad162b0098d880f3e4",
+    "MultiGrowth.lean": "520f075a2dabb050070b3fd162244112791f67f9c89c6b75a2555e4ef5427cb4",
+    "MultinacciSpec.lean": "3cd70ca6860c0fb58a0b48f7914d19d62735be07ab641c4bea45c914f882eef1",
+    "Phase.lean": "a1d283c971373f02acfe82ea2ad1f1773f00e51897804764d0d61c4f25d47aab",
+    "PointChallenge.lean": "326e8b86ed5e1060e8c8ac43b325e35b063467b1c2db5410940943e120408a69",
+    "PointSolution.lean": "02873707b3ce87d285b085bf0a0dab2958e6e5e3ed6c87fafa787e475fa5bf27",
+    "comparator.json": "75bb60a5a91f88f581bc2ba7d98a4b409272ca6b557dd355e0db6d79a09bf485",
+    "lake-manifest.json": "f1912e56b19a2822dd282635c566f7310bfe331e2388a8e8d0b9de6156740129",
+    "lakefile.toml": "8a565abf4701fb118a8bb1a102848f2d436d528138895437ffec3ee6f874727c",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "proof_inputs_sha256": "0d39e36f0eb394ca8ec3aa8787ae12ae84ad73ad0498fb469453a8b4a8726a2e",
+  "roots": [
+    "Multinacci.CanonicalPoint.complete",
+    "Multinacci.CanonicalPoint.same_budget",
+    "Multinacci.CanonicalPoint.full_bound",
+    "Multinacci.CanonicalPoint.inclusive"
+  ],
+  "scope": "For every integer d ≥ 2 and shift s ≥ 0, consider partial output machines reading binary digits most significant first. Correctness only on words beginning with 1 and avoiding d consecutive ones has the same feasible state counts as correctness on all legal words, including padding and the empty word, with rejection of all illegal words. One may change the initial state and delete some transitions on 1 while preserving the state set, outputs and all transitions on 0. If L(k) sums the first k digit weights, n ≥ d + (d−1)k for s ≥ L(k), and n ≥ d + (d−1)(k+1) for s > L(k)."
+}
