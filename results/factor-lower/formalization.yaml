@@ -1,0 +1,79 @@
+version: v0.4
+project:
+  name: Lower bounds for comparing factors of automatic sequences
+  description: For t >= 2, a binary-output generator with 2t+2 states in base 1+t+t*t!
+    forces at least t! states in every correct partial deterministic factor comparator.
+    For fixed base two and t pairwise coprime lengths p(i) >= 2, another generator
+    has sum_i p(i) + t + 3 states and forces at least product_i p(i) comparator states.
+    Inputs are synchronized, padded and read most significant digit first.
+  authors:
+  - Ranbaixin
+  responsible_maintainers:
+  - Ranbaixin
+  license: MIT
+classification:
+  arxiv:
+  - cs.FL
+  - math.CO
+  msc2020:
+  - 68Q45
+  - 68R15
+sources:
+- title: A partition bound for factor equality in automatic sequences
+  type: other
+  id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/d2c9dfe7c0ddcf791a863e443396fc201974911c/results/factor-profile
+  authors:
+  - Ranbaixin
+  relationship: adapts
+  note: The generator and three-track query definitions are reused. The upper bound
+    is separate. The new proofs construct families of distinguishable live prefixes
+    for partial deterministic comparison.
+- title: Complexity of Linear Subsequences of k-Automatic Sequences
+  type: other
+  id: https://arxiv.org/abs/2512.10017v5
+  relationship: adapts
+  note: Section 6, Open Problem 3 asks for state complexity bounds. We give finite
+    lower bounds in the padded most-significant-digit-first convention. Only the second
+    family fixes the base.
+  authors:
+  - Delaram Moradi
+  - Narad Rampersad
+  - Jeffrey Shallit
+- title: Finite automata and unary languages
+  authors:
+  - Marek Chrobak
+  type: article
+  id: https://www.sciencedirect.com/science/article/pii/0304397586901428
+  relationship: background
+  note: Theoretical Computer Science 47 (1986), 149-158. The use of simultaneous cycles
+    is related to unary automata lower bounds. Here a whole factor tests branches
+    of one deterministic generator.
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI GPT-6 family
+    framework: OpenAI Codex
+    prompting_notes: OpenAI Codex helped derive the arguments, write Lean proofs,
+      run checks, compare sources and prepare this distribution. DeepSeek Flash and
+      MiMo assisted earlier work in the wider project. Model outputs supply no axioms.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex
+  notes: Codex checked the statements and local validation evidence. Kernel checks
+    are independent of these assessments. No external peer review is claimed.
+fidelity:
+  divergences: Partial deterministic comparators may omit the rejecting dead state.
+    The factorial construction varies the base. The binary construction uses t selectors
+    and three additional states besides the cycles. Neither target asserts a minimum
+    generator size.
+status:
+  notes: Two finite lower bounds. The optimal order for a fixed base and the time
+    to construct the comparator remain outside these targets.
+related_formalizations:
+- id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/d2c9dfe7c0ddcf791a863e443396fc201974911c/results/factor-profile
+  relationship: builds-on
+  note: The generator and three-track query definitions are reused. The upper bound
+    is separate. The new proofs construct families of distinguishable live prefixes
+    for partial deterministic comparison.

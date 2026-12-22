@@ -1,0 +1,55 @@
+{
+  "axioms": [
+    "'FactorBound.factorial_lower' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'FactorBound.binary_lower' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "checks": [
+    "clean build",
+    "leanchecker per module",
+    "Comparator",
+    "con-ron --verified",
+    "NanoDa",
+    "Lean kernel",
+    "axiom audit",
+    "changed signatures rejected"
+  ],
+  "con_ron_declarations": 5925,
+  "local_receipt_sha256": "6b66dd8ce6367df647558bd7226ab4780b3f4aaaf63a4fd96794570165295565",
+  "modules": [
+    "FactorialInput",
+    "Cycles",
+    "Probes",
+    "FactorialSolution",
+    "BinaryTree",
+    "BinaryProbe",
+    "BinarySolution",
+    "LowerSolution"
+  ],
+  "negative": "The negative test increases each lower bound by one. Both proof applications fail the type check.",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "proof_inputs": {
+    "BinaryProbe.lean": "ecab3bed35a75cfe5cd8ab94333d73503ee3f6a54369593e173f9da15cbcdd19",
+    "BinarySolution.lean": "ebae9b2d9ddceb2649af9d01144036057257349e62c4ae7151fe15fe7eb3e6af",
+    "BinaryTree.lean": "5ee3a69175155e6ffc140d5a04482bf1e437f4b0bc118b6f33b07a6836b57834",
+    "Cycles.lean": "18dbe3cd51e630c4bf8913163a99ebe2715807b77d16ebfce8efc9ef62bebe2a",
+    "FactorialInput.lean": "2794c03b9277076ee2411f3b553bae6694e715ef5892743eaf30c76e73771f9b",
+    "FactorialSolution.lean": "d476f0d472b2e9e32b11884790bc0d7603452eb12de2662b24a375aec7f9613d",
+    "LowerChallenge.lean": "dfbc61505fe998cb6ddc1789d037d149e7e98de8491fbf9b702ea370d7523b75",
+    "LowerSolution.lean": "9a377f7939e5ef4518b423f0b6b8dd03ab8bdca12cc63ded6ba3ce618c3d6b0c",
+    "Probes.lean": "1daeb02339ec68dbcceb72c26633a102c0676ea0f9c69aaf451142ad172445fd",
+    "comparator.json": "715bc5b2b7b3f028a19342ba6aca7eed0a977c500e42cd42386e3962d3b946fa",
+    "lake-manifest.json": "4433c10e8901ef58df7eebe3f65762ed5c4626362887e62655fe6e1cfdcb0061",
+    "lakefile.toml": "5a67533153b6780f0b219c00dda23b04bd80a9b29b5e5374688f151347c92ebb",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "proof_inputs_sha256": "a4ea04f538ac70d9d5cc8f9f2a014f1e8ceff1f75beaeb2a74b1c57230cef4e8",
+  "roots": [
+    "FactorBound.factorial_lower",
+    "FactorBound.binary_lower"
+  ],
+  "scope": "For t >= 2, a binary-output generator with 2t+2 states in base 1+t+t*t! forces at least t! states in every correct partial deterministic factor comparator. For fixed base two and t pairwise coprime lengths p(i) >= 2, another generator has sum_i p(i) + t + 3 states and forces at least product_i p(i) comparator states. Inputs are synchronized, padded and read most significant digit first."
+}

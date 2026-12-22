@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+type: software
+message: Please cite this version using its title, author and version.
+title: Lower bounds for comparing factors of automatic sequences
+abstract: For t >= 2, a binary-output generator with 2t+2 states in base 1+t+t*t!
+  forces at least t! states in every correct partial deterministic factor comparator.
+  For fixed base two and t pairwise coprime lengths p(i) >= 2, another generator has
+  sum_i p(i) + t + 3 states and forces at least product_i p(i) comparator states.
+  Inputs are synchronized, padded and read most significant digit first.
+version: 5.5.0-rc.7fe6b535b9
+authors:
+- family-names: Ranbaixin
+license: MIT
+keywords:
+- Lean 4
+- discrete mathematics
+- formal verification
+references:
+- type: software
+  title: A partition bound for factor equality in automatic sequences
+  url: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/d2c9dfe7c0ddcf791a863e443396fc201974911c/results/factor-profile
+  authors:
+  - family-names: Ranbaixin

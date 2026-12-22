@@ -1,0 +1,26 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Ranbaixin"
+    }
+  ],
+  "description": "For t >= 2, a binary-output generator with 2t+2 states in base 1+t+t*t! forces at least t! states in every correct partial deterministic factor comparator. For fixed base two and t pairwise coprime lengths p(i) >= 2, another generator has sum_i p(i) + t + 3 states and forces at least product_i p(i) comparator states. Inputs are synchronized, padded and read most significant digit first.",
+  "keywords": [
+    "Lean 4",
+    "discrete mathematics",
+    "formal verification"
+  ],
+  "language": "eng",
+  "license": "mit",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/d2c9dfe7c0ddcf791a863e443396fc201974911c/results/factor-profile",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    }
+  ],
+  "title": "Lower bounds for comparing factors of automatic sequences",
+  "upload_type": "software",
+  "version": "5.5.0-rc.7fe6b535b9"
+}

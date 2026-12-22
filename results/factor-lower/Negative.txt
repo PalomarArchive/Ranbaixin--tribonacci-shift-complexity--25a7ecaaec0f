@@ -1,0 +1,20 @@
+import LowerSolution
+open FactorBound
+example (t : ℕ) (ht : 2 ≤ t) :
+    let b := 1 + t + t * t.factorial
+    ∃ (h : ℕ → Bool) (q : Fin (2*t+2))
+      (δ : Fin (2*t+2) → Fin b → Fin (2*t+2)) (τ : Fin (2*t+2) → Bool),
+      Generates h q δ τ ∧
+      ∀ (n : ℕ) (s : Fin n) (f : Fin n → Col b → Option (Fin n)) (out : Fin n → Bool),
+        (∀ w, accepts s f out w ↔ equalAt h (w.foldl extend initial)) → t.factorial + 1 ≤ n := by
+  exact factorial_lower t ht
+
+example (t : ℕ)
+    (p : Fin t → ℕ) (hp : ∀ i, 2 ≤ p i)
+    (cop : ∀ i j, i ≠ j → (p i).Coprime (p j)) :
+    let m := (∑ i, p i) + t + 3
+    ∃ (h : ℕ → Bool) (q : Fin m) (δ : Fin m → Fin 2 → Fin m) (τ : Fin m → Bool),
+      Generates h q δ τ ∧
+      ∀ (n : ℕ) (s : Fin n) (f : Fin n → Col 2 → Option (Fin n)) (out : Fin n → Bool),
+        (∀ w, accepts s f out w ↔ equalAt h (w.foldl extend initial)) → (∏ i, p i) + 1 ≤ n := by
+  exact binary_lower t p hp cop

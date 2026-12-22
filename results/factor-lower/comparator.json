@@ -1,0 +1,13 @@
+{
+  "challenge_module": "LowerChallenge",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solution_module": "LowerSolution",
+  "theorem_names": [
+    "FactorBound.factorial_lower",
+    "FactorBound.binary_lower"
+  ]
+}
