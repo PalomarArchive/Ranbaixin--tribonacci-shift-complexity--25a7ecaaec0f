@@ -1,0 +1,87 @@
+version: v0.4
+project:
+  name: The distribution of state counts for shifts of the Fibonacci word
+  description: For k >= 2 and F(k+1) <= s < F(k+2), the least state count for shift
+    s ranges from k+2 to 2k. Only the final shift attains 2k. For 2 <= j <= k, exactly
+    F(k-j+2) shifts require at least k+j states. For 2 <= j < k, exactly F(k-j) require
+    k+j states. The sum of the minima plus two is (k+2)F(k)+F(k+1). Partial machines
+    read legal padded Zeckendorf position words most significant digit first.
+  authors:
+  - Ranbaixin
+  responsible_maintainers:
+  - Ranbaixin
+  license: MIT
+classification:
+  arxiv:
+  - cs.FL
+  - math.CO
+  msc2020:
+  - 68Q45
+  - 68R15
+sources:
+- title: Common suffixes and the exact state complexity of Fibonacci shifts
+  type: other
+  id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/39effc94c79cf8218fb2514ee0cf3827a934e4cc/results/fibonacci-msd
+  authors:
+  - Ranbaixin
+  relationship: adapts
+  note: All fifteen solution modules are included unchanged. The new Distribution
+    module uses the exact state minimum to count shifts throughout each complete Fibonacci
+    block.
+- title: Exact msd-first state complexity of shifts of the Fibonacci word
+  type: other
+  id: https://lean.up.railway.app/papers/fib-shift-msd-v1.pdf
+  authors:
+  - Korea Superintelligence Labs
+  relationship: background
+  note: Definition 2.1 and Conjecture 6.4 provide the shift problem. Remark 6.7 reports
+    empirical frequencies and a mean excess on a finite range. We prove exact counts
+    and totals for every complete block.
+- title: State Complexity of Shifts of the Fibonacci Word
+  type: other
+  id: https://arxiv.org/abs/2603.18858v1
+  relationship: background
+  note: Section 4 gives the interval method for an upper bound.
+  authors:
+  - Delaram Moradi
+  - Pierre Popoli
+  - Jeffrey Shallit
+  - Ingrid Vukusic
+- title: Fixed-Term Zeckendorf Representations
+  authors:
+  - Martin Griffiths
+  type: article
+  id: https://fq.math.ca/Papers1/52-4/Griffiths4292014.pdf#page=2
+  relationship: background
+  note: The Fibonacci Quarterly 52 (2014), 331-335, Lemma 3.1. This gives a related
+    count by largest summand when the least summand is fixed. Here a digit bijection
+    gives the tail counts.
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI GPT-6 family
+    framework: OpenAI Codex
+    prompting_notes: OpenAI Codex helped derive the arguments, write Lean proofs,
+      run checks, compare sources and prepare this distribution. DeepSeek Flash and
+      MiMo assisted earlier work in the wider project. Model outputs supply no axioms.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex
+  notes: Codex checked the statements and local validation evidence. Kernel checks
+    are independent of these assessments. No external peer review is claimed.
+fidelity:
+  divergences: Legal position words have no adjacent ones. Lists store units first
+    and runs read the tail first. Leading zeros and the empty word are permitted.
+    Illegal words are unconstrained. The results concern complete finite blocks of
+    shifts.
+status:
+  notes: Six finite block statements. Limit laws and empirical frequencies are outside
+    these targets.
+related_formalizations:
+- id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/39effc94c79cf8218fb2514ee0cf3827a934e4cc/results/fibonacci-msd
+  relationship: builds-on
+  note: All fifteen solution modules are included unchanged. The new Distribution
+    module uses the exact state minimum to count shifts throughout each complete Fibonacci
+    block.

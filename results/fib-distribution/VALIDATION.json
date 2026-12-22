@@ -1,0 +1,79 @@
+{
+  "axioms": [
+    "'FibShift.Distribution.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'FibShift.Distribution.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'FibShift.Distribution.last_iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'FibShift.Distribution.tail' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'FibShift.Distribution.frequency' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'FibShift.Distribution.total' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "checks": [
+    "clean build",
+    "leanchecker per module",
+    "Comparator",
+    "con-ron --verified",
+    "NanoDa",
+    "Lean kernel",
+    "axiom audit",
+    "changed signatures rejected"
+  ],
+  "con_ron_declarations": 14672,
+  "local_receipt_sha256": "d95f006df8e4222afd7940606bc25fbb856f095f6bb59f11935c54770bedc9ad",
+  "modules": [
+    "Digits",
+    "Rotation",
+    "Separation",
+    "Lower",
+    "Reach",
+    "Minimal",
+    "Count",
+    "Jump",
+    "Formula",
+    "Conjecture",
+    "Small",
+    "Parity",
+    "Counters",
+    "Linear",
+    "Solution",
+    "Distribution"
+  ],
+  "negative": "The negative test changes F(k-j) to F(k-j+1) in the frequency and adds one instead of two to the sum in the total. Both proof applications fail the type check.",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "proof_inputs": {
+    "Conjecture.lean": "d20a3ba7cbf423513c146725ae7cd4cbc15fe27dd9e81e47690cfb081e2d2934",
+    "Count.lean": "cf24c309785cf003934498d3e7aba1a4cbc2dcfe594efad9d8a525c0e9fdfd7b",
+    "Counters.lean": "cc8b6a7cf32be5037c064bc9a736b171844f0e73a5c9919f765a7aaf0770c7e5",
+    "Digits.lean": "696bbe7d2c3a4c381fecba55636a91d38b43c2caf73e75f6541d6bf75c0d7a4b",
+    "Distribution.lean": "0977d166e11a9308709a25cc1d430cba1a0ed947ce67545a0b972747ff1ef0d8",
+    "DistributionChallenge.lean": "8e9a269c79281e81f568d0a89bed8c0fe5de83871b10f43d1473916e53b3fe45",
+    "Formula.lean": "5f3fc7d982e02dd5d21b289cba1927ca3b33da014e34b04ca24f73274aafd44c",
+    "Jump.lean": "0fae137b95329095ff1f3530e94d1c84f97f87ae99949ad0b3e48c2114935583",
+    "Linear.lean": "4d3badb88b6c61f81a36dfa2fa158c0d07d75f050e4ac2748c7a24767f7b842c",
+    "Lower.lean": "121248ea2d428c39f70011e2645c57fb24572ce21a175eeeba3b1e9582300d8b",
+    "Minimal.lean": "5c213b0b4a90a42d4469b6a379095509f829bb64b811f8a3c53d4afa6466c52f",
+    "Parity.lean": "4cc8896fbaf5143d89db589c23d7b94ac9cb2c18314d68a1122280776c9a9ffe",
+    "Reach.lean": "293958cf2b848b540844904c8f3af97e10b01364708c28ab15ef8cdfca715806",
+    "Rotation.lean": "ba20a82431002f32085fccfe26633b3effbbcf6439c6aaeb3eb952bf7a9ba5df",
+    "Separation.lean": "57a9779452f0c5ed334157f2fedb1068493ddfd7fed7f30674ae6cc3c261c70a",
+    "Small.lean": "b1b3090d950bc349f43f9f8705626a1a339fba13ed6c7f9dd80f3fc1ed26bf40",
+    "Solution.lean": "064098738f1eb68c25f8cfde803e4332148db13bcdfe25c6aedb1c544358cb39",
+    "comparator.json": "d3fe3b6bc86cd871268d905e8062319b4b4d12ea88a155b56a6443065c58078a",
+    "lake-manifest.json": "b9a9ab23c4f81cade20d29054fab4328e483e28622187475b0246e0e66be8b65",
+    "lakefile.toml": "751ca99579593a96b918fad8cb08bf02e4b3feb54d0b8a43dce9a6273879a2d2",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "proof_inputs_sha256": "6c9db9e86bc42171410f5b80b326546cbcaeca9f8941d2367a114607bdf91827",
+  "roots": [
+    "FibShift.Distribution.bounds",
+    "FibShift.Distribution.endpoints",
+    "FibShift.Distribution.last_iff",
+    "FibShift.Distribution.tail",
+    "FibShift.Distribution.frequency",
+    "FibShift.Distribution.total"
+  ],
+  "scope": "For k >= 2 and F(k+1) <= s < F(k+2), the least state count for shift s ranges from k+2 to 2k. Only the final shift attains 2k. For 2 <= j <= k, exactly F(k-j+2) shifts require at least k+j states. For 2 <= j < k, exactly F(k-j) require k+j states. The sum of the minima plus two is (k+2)F(k)+F(k+1). Partial machines read legal padded Zeckendorf position words most significant digit first."
+}

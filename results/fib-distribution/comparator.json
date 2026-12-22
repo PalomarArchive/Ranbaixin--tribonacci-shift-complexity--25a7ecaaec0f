@@ -1,0 +1,17 @@
+{
+  "challenge_module": "DistributionChallenge",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solution_module": "Distribution",
+  "theorem_names": [
+    "FibShift.Distribution.bounds",
+    "FibShift.Distribution.endpoints",
+    "FibShift.Distribution.last_iff",
+    "FibShift.Distribution.tail",
+    "FibShift.Distribution.frequency",
+    "FibShift.Distribution.total"
+  ]
+}

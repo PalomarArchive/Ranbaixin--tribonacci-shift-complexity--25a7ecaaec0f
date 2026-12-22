@@ -1,0 +1,26 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Ranbaixin"
+    }
+  ],
+  "description": "For k >= 2 and F(k+1) <= s < F(k+2), the least state count for shift s ranges from k+2 to 2k. Only the final shift attains 2k. For 2 <= j <= k, exactly F(k-j+2) shifts require at least k+j states. For 2 <= j < k, exactly F(k-j) require k+j states. The sum of the minima plus two is (k+2)F(k)+F(k+1). Partial machines read legal padded Zeckendorf position words most significant digit first.",
+  "keywords": [
+    "Lean 4",
+    "discrete mathematics",
+    "formal verification"
+  ],
+  "language": "eng",
+  "license": "mit",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/39effc94c79cf8218fb2514ee0cf3827a934e4cc/results/fibonacci-msd",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    }
+  ],
+  "title": "The distribution of state counts for shifts of the Fibonacci word",
+  "upload_type": "software",
+  "version": "5.5.0-rc.c0e53aa7ae"
+}

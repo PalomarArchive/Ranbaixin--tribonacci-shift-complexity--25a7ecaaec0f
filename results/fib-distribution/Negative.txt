@@ -1,0 +1,10 @@
+import Distribution
+open Nat Finset FibShift.Distribution
+
+example (k j : ℕ) (hj : 2 ≤ j) (lt : j < k) :
+    ((Ico (fib (k+1)) (fib (k+2))).filter (fun s => states s = k+j)).card = fib (k-j+1) :=
+  frequency k j hj lt
+
+example (k : ℕ) (hk : 2 ≤ k) :
+    (∑ s ∈ Ico (fib (k+1)) (fib (k+2)), states s) + 1 = (k+2)*fib k + fib (k+1) :=
+  total k hk
