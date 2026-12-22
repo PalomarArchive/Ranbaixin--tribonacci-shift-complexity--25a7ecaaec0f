@@ -1,0 +1,99 @@
+version: v0.4
+project:
+  name: Exact counts and sums for Fibonacci shifts up to any cutoff
+  description: For each shift s from 2 through X, subtract its Zeckendorf length from
+    the minimum number of states of a partial output machine reading legal padded
+    positions most significant digit first. For every integer X >= 2 we give exact
+    tail counts and the sum of these excesses, including when the final Fibonacci
+    block is incomplete. Tails above the digit length K of X vanish. For K >= 3 a
+    correction word of weight h occurs for some cutoff of length K exactly when 2h+2
+    <= K.
+  authors:
+  - Ranbaixin
+  responsible_maintainers:
+  - Ranbaixin
+  license: MIT
+classification:
+  arxiv:
+  - cs.FL
+  - math.CO
+  msc2020:
+  - 68Q45
+  - 68R15
+sources:
+- title: The distribution of state counts for shifts of the Fibonacci word
+  type: other
+  authors:
+  - Ranbaixin
+  id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/4519c5a357499249b727accfb11424924063e07b/results/fib-distribution
+  relationship: adapts
+  note: All sixteen solution modules are reused unchanged. Five additional modules
+    handle arbitrary cutoffs, the sum of excesses and the attainable correction weights.
+- title: Common suffixes and the exact state complexity of Fibonacci shifts
+  type: other
+  id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/39effc94c79cf8218fb2514ee0cf3827a934e4cc/results/fibonacci-msd
+  authors:
+  - Ranbaixin
+  relationship: adapts
+  note: The first fifteen solution modules establish the exact minimum for an individual
+    shift. They are included unchanged through the complete-block development.
+- title: Exact msd-first state complexity of shifts of the Fibonacci word
+  type: other
+  id: https://lean.up.railway.app/papers/fib-shift-msd-v1.pdf
+  authors:
+  - Korea Superintelligence Labs
+  relationship: background
+  note: Definition 2.1 and Conjecture 6.4 give the shift problem. Remark 6.7 reports
+    empirical frequencies and a mean excess. Here the upper limit of the sample is
+    arbitrary.
+- title: State Complexity of Shifts of the Fibonacci Word
+  type: other
+  id: https://arxiv.org/abs/2603.18858v1
+  relationship: background
+  note: Section 4 gives the interval method for an upper bound.
+  authors:
+  - Delaram Moradi
+  - Pierre Popoli
+  - Jeffrey Shallit
+  - Ingrid Vukusic
+- title: Fixed-Term Zeckendorf Representations
+  authors:
+  - Martin Griffiths
+  type: article
+  id: https://fq.math.ca/Papers1/52-4/Griffiths4292014.pdf#page=2
+  relationship: background
+  note: The Fibonacci Quarterly 52 (2014), 331-335, Lemma 3.1. This gives a related
+    count by largest summand when the least summand is fixed. Here a digit bijection
+    gives the tail counts.
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI GPT-6 family
+    framework: OpenAI Codex
+    prompting_notes: OpenAI Codex helped derive the arguments, write Lean proofs,
+      run checks, compare sources and prepare this distribution. DeepSeek Flash and
+      MiMo assisted earlier work in the wider project. Model outputs supply no axioms.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex
+  notes: A separate Codex session checked the three mathematical statements, boundary
+    cases and local validation evidence. No external peer review is claimed.
+fidelity:
+  divergences: Leading zeros and the empty input are allowed. Illegal position words
+    are unconstrained. Lean stores digits units first, with the most significant digit
+    read first. Each excess uses the unpadded length of its own shift. The cutoff
+    X is inclusive.
+status:
+  notes: Three integer statements for arbitrary finite cutoffs. Real asymptotic estimates,
+    limiting distributions and sets of accumulation points require separate arguments.
+related_formalizations:
+- id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/4519c5a357499249b727accfb11424924063e07b/results/fib-distribution
+  relationship: builds-on
+  note: All sixteen solution modules are reused unchanged. Five additional modules
+    handle arbitrary cutoffs, the sum of excesses and the attainable correction weights.
+- id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/39effc94c79cf8218fb2514ee0cf3827a934e4cc/results/fibonacci-msd
+  relationship: builds-on
+  note: The first fifteen solution modules establish the exact minimum for an individual
+    shift. They are included unchanged through the complete-block development.

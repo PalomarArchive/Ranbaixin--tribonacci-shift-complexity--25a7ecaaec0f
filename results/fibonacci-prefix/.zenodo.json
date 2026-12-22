@@ -1,0 +1,31 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Ranbaixin"
+    }
+  ],
+  "description": "For each shift s from 2 through X, subtract its Zeckendorf length from the minimum number of states of a partial output machine reading legal padded positions most significant digit first. For every integer X >= 2 we give exact tail counts and the sum of these excesses, including when the final Fibonacci block is incomplete. Tails above the digit length K of X vanish. For K >= 3 a correction word of weight h occurs for some cutoff of length K exactly when 2h+2 <= K.",
+  "keywords": [
+    "Lean 4",
+    "discrete mathematics",
+    "formal verification"
+  ],
+  "language": "eng",
+  "license": "mit",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/4519c5a357499249b727accfb11424924063e07b/results/fib-distribution",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/39effc94c79cf8218fb2514ee0cf3827a934e4cc/results/fibonacci-msd",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    }
+  ],
+  "title": "Exact counts and sums for Fibonacci shifts up to any cutoff",
+  "upload_type": "software",
+  "version": "5.5.0-rc.b5e64f1c1a"
+}

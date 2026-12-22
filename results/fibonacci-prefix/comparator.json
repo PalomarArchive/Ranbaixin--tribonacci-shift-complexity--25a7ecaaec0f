@@ -1,0 +1,14 @@
+{
+  "challenge_module": "AggregateChallenge",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solution_module": "Aggregate",
+  "theorem_names": [
+    "FibShift.Distribution.all_prefixes",
+    "FibShift.Distribution.outside",
+    "FibShift.Distribution.cutoff_weights"
+  ]
+}

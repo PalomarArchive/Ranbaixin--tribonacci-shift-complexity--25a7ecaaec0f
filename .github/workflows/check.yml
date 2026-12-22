@@ -1,0 +1,20 @@
+name: Exact counts and sums for Fibonacci shifts up to any cutoff preflight
+'on':
+  push:
+    branches:
+    - research/v55-preflight-fibonacci-prefix
+permissions:
+  contents: read
+jobs:
+  mechanical:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@44e9b92236abf993fa0e97c7d01046bd661a8d61
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: 44e9b92236abf993fa0e97c7d01046bd661a8d61
+      request_id: c084a8a52804
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"authorization_relationship": "I am a responsible author or maintainer",
+        "comparator_config_path": "results/fibonacci-prefix/comparator.json", "project_path":
+        "results/fibonacci-prefix"}'

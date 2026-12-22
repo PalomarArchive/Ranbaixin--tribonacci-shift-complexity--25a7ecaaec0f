@@ -1,0 +1,20 @@
+import Aggregate
+open Finset Nat FibShift FibShift.Distribution
+
+example (X j : ℕ) (l : 2 ≤ X) (hj : X.greatestFib-1 < j) :
+    counts (X+1) j = 1 := outside X j l hj
+
+example (k h : ℕ) (hk : 3 ≤ k) :
+    (∃ X ∈ Ico (fib (k+1)) (fib (k+2)), ∃ z : Word, OK z ∧ z.length = k-2 ∧
+        X + 2 + value z = fib (k+2) ∧ (z.filter id).length = h) ↔ 2*h+1 ≤ k :=
+  cutoff_weights k h hk
+
+example (X : ℕ) (l : 2 ≤ X) :
+    let K := X.greatestFib - 1
+    (X+1 = fib (K+2) ∧
+      (∀ j, 2 ≤ j → j ≤ K → counts (X+1) j + 2 = fib (K-j+4)) ∧
+      mass X + 2*K + 1 = 2*(X-1) + fib (K+3)) ∨
+    (∃ z : Word, OK z ∧ z.length = K-2 ∧ X+2+value z = fib (K+2) ∧
+      (∀ j, 2 ≤ j → j ≤ K → counts (X+1) j + 3 + value (z.drop (j-2)) = fib (K-j+4)) ∧
+      mass X + 3*(K-2) + ev 3 z + 4 =
+        2*(X-1) + fib (K+3) + 2*(z.filter id).length) := all_prefixes X l

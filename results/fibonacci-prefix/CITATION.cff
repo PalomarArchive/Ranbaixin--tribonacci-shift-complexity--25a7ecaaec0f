@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+type: software
+message: Please cite this version using its title, author and version.
+title: Exact counts and sums for Fibonacci shifts up to any cutoff
+abstract: For each shift s from 2 through X, subtract its Zeckendorf length from the
+  minimum number of states of a partial output machine reading legal padded positions
+  most significant digit first. For every integer X >= 2 we give exact tail counts
+  and the sum of these excesses, including when the final Fibonacci block is incomplete.
+  Tails above the digit length K of X vanish. For K >= 3 a correction word of weight
+  h occurs for some cutoff of length K exactly when 2h+2 <= K.
+version: 5.5.0-rc.b5e64f1c1a
+authors:
+- family-names: Ranbaixin
+license: MIT
+keywords:
+- Lean 4
+- discrete mathematics
+- formal verification
+references:
+- type: software
+  title: The distribution of state counts for shifts of the Fibonacci word
+  url: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/4519c5a357499249b727accfb11424924063e07b/results/fib-distribution
+  authors: &id001
+  - family-names: Ranbaixin
+- type: software
+  title: Common suffixes and the exact state complexity of Fibonacci shifts
+  url: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/39effc94c79cf8218fb2514ee0cf3827a934e4cc/results/fibonacci-msd
+  authors: *id001

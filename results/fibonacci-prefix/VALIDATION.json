@@ -1,0 +1,83 @@
+{
+  "axioms": [
+    "'FibShift.Distribution.all_prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'FibShift.Distribution.outside' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'FibShift.Distribution.cutoff_weights' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "checks": [
+    "clean build",
+    "leanchecker per module",
+    "Comparator",
+    "con-ron --verified",
+    "NanoDa",
+    "Lean kernel",
+    "axiom audit",
+    "three changed signatures rejected"
+  ],
+  "con_ron_declarations": 14793,
+  "local_receipt_sha256": "e8c6ef00143e77ec9912e6ea5465daeafe7941bad0f9c0031e49bd3c5c472e58",
+  "modules": [
+    "Digits",
+    "Rotation",
+    "Separation",
+    "Lower",
+    "Reach",
+    "Minimal",
+    "Count",
+    "Jump",
+    "Formula",
+    "Conjecture",
+    "Small",
+    "Parity",
+    "Counters",
+    "Linear",
+    "Solution",
+    "Distribution",
+    "Prefix",
+    "DigitMass",
+    "DigitTotals",
+    "DigitWeights",
+    "Aggregate"
+  ],
+  "negative": "The three negative checks replace the empty tail count by one, change the weight condition to 2h+1 <= K and replace the constant 5 by 4 in the partial sum identity. Lean rejects all three proof applications.",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "proof_inputs": {
+    "Aggregate.lean": "82e8b3c08f47690ced276f003419d8d21a465fead69265fe6c6603cec475a299",
+    "AggregateChallenge.lean": "e71c05e741b976642186046ad7fe8c006b17759d49f3cb91221090233fe71ec7",
+    "Conjecture.lean": "d20a3ba7cbf423513c146725ae7cd4cbc15fe27dd9e81e47690cfb081e2d2934",
+    "Count.lean": "cf24c309785cf003934498d3e7aba1a4cbc2dcfe594efad9d8a525c0e9fdfd7b",
+    "Counters.lean": "cc8b6a7cf32be5037c064bc9a736b171844f0e73a5c9919f765a7aaf0770c7e5",
+    "DigitMass.lean": "9f4b0cc20af1941d5e64d10e53a3903ded3f3ae1c234cd1acafe922bc2da8bbf",
+    "DigitTotals.lean": "c8fff80375a27a06be0c44919de5c63a36ea4eeeaef5e14951ceb66c1d8b60d3",
+    "DigitWeights.lean": "2596923b913e99edbeb85f4f3d4e2bc45b52fa22eb52ecd7822496da1ac60e2e",
+    "Digits.lean": "696bbe7d2c3a4c381fecba55636a91d38b43c2caf73e75f6541d6bf75c0d7a4b",
+    "Distribution.lean": "0977d166e11a9308709a25cc1d430cba1a0ed947ce67545a0b972747ff1ef0d8",
+    "Formula.lean": "5f3fc7d982e02dd5d21b289cba1927ca3b33da014e34b04ca24f73274aafd44c",
+    "Jump.lean": "0fae137b95329095ff1f3530e94d1c84f97f87ae99949ad0b3e48c2114935583",
+    "Linear.lean": "4d3badb88b6c61f81a36dfa2fa158c0d07d75f050e4ac2748c7a24767f7b842c",
+    "Lower.lean": "121248ea2d428c39f70011e2645c57fb24572ce21a175eeeba3b1e9582300d8b",
+    "Minimal.lean": "5c213b0b4a90a42d4469b6a379095509f829bb64b811f8a3c53d4afa6466c52f",
+    "Parity.lean": "4cc8896fbaf5143d89db589c23d7b94ac9cb2c18314d68a1122280776c9a9ffe",
+    "Prefix.lean": "3b3af49b8c3c4d49a633409b2e8927912f98e713865f6bdd76da4a986c64b578",
+    "Reach.lean": "293958cf2b848b540844904c8f3af97e10b01364708c28ab15ef8cdfca715806",
+    "Rotation.lean": "ba20a82431002f32085fccfe26633b3effbbcf6439c6aaeb3eb952bf7a9ba5df",
+    "Separation.lean": "57a9779452f0c5ed334157f2fedb1068493ddfd7fed7f30674ae6cc3c261c70a",
+    "Small.lean": "b1b3090d950bc349f43f9f8705626a1a339fba13ed6c7f9dd80f3fc1ed26bf40",
+    "Solution.lean": "064098738f1eb68c25f8cfde803e4332148db13bcdfe25c6aedb1c544358cb39",
+    "comparator.json": "8ffdb07aa7275c7cfd4e0041bf6e48f735cb0d8bfd639a86bc5d5725efcec0af",
+    "lake-manifest.json": "b9a9ab23c4f81cade20d29054fab4328e483e28622187475b0246e0e66be8b65",
+    "lakefile.toml": "12e06dca30d5bb12dcd0c6cb471f8a122dd3a011a7a4c8d694c72e1776eb9386",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "proof_inputs_sha256": "6032a1eab75da885f2865bf0d16976686e8361509184f2653440b4f9d4540b42",
+  "roots": [
+    "FibShift.Distribution.all_prefixes",
+    "FibShift.Distribution.outside",
+    "FibShift.Distribution.cutoff_weights"
+  ],
+  "scope": "For each shift s from 2 through X, subtract its Zeckendorf length from the minimum number of states of a partial output machine reading legal padded positions most significant digit first. For every integer X >= 2 we give exact tail counts and the sum of these excesses, including when the final Fibonacci block is incomplete. Tails above the digit length K of X vanish. For K >= 3 a correction word of weight h occurs for some cutoff of length K exactly when 2h+2 <= K."
+}
