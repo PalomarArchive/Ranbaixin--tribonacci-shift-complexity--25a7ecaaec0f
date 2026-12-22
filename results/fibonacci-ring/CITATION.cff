@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+type: software
+message: Please cite this version using its title, author and version.
+title: Linear dimensions six and nine for the state complexity of Fibonacci shifts
+abstract: For a legal Zeckendorf shift word, take the least number of states of a
+  partial output machine generating the shifted Fibonacci word on every legal position
+  numeral. Input is most significant digit first, with arbitrary leading zeros and
+  the empty word allowed. If invalid shift words are unconstrained, this function
+  has least linear representation dimension six over the nonnegative integers. Over
+  every nontrivial commutative ring, its natural-number values cast to the ring have
+  least dimension six under that convention and nine if all invalid shift words must
+  score zero.
+version: 5.5.0-rc.12f8042438
+authors:
+- family-names: Ranbaixin
+license: MIT
+keywords:
+- Lean 4
+- discrete mathematics
+- formal verification
+references:
+- type: software
+  title: Source development for Linear dimensions six and nine for the state complexity
+    of Fibonacci shifts
+  url: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/ede20e6a9c08dd05a027da039ea859802c85f6d4/results/fibonacci-nine
+  authors:
+  - family-names: Ranbaixin

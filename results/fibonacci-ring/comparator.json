@@ -1,0 +1,14 @@
+{
+  "challenge_module": "OverChallenge",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solution_module": "OverRing",
+  "theorem_names": [
+    "FibShift.LegalSeries.minimal_dimension",
+    "FibShift.Over.minimal_zero",
+    "FibShift.Over.minimal_legal"
+  ]
+}

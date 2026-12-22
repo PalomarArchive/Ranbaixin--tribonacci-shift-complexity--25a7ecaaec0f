@@ -1,0 +1,103 @@
+version: v0.4
+project:
+  name: Linear dimensions six and nine for the state complexity of Fibonacci shifts
+  description: For a legal Zeckendorf shift word, take the least number of states
+    of a partial output machine generating the shifted Fibonacci word on every legal
+    position numeral. Input is most significant digit first, with arbitrary leading
+    zeros and the empty word allowed. If invalid shift words are unconstrained, this
+    function has least linear representation dimension six over the nonnegative integers.
+    Over every nontrivial commutative ring, its natural-number values cast to the
+    ring have least dimension six under that convention and nine if all invalid shift
+    words must score zero.
+  authors:
+  - Ranbaixin
+  responsible_maintainers:
+  - Ranbaixin
+  license: MIT
+classification:
+  arxiv:
+  - cs.FL
+  - math.CO
+  msc2020:
+  - 68Q45
+  - 68R15
+sources:
+- title: The zero-extended state complexity of Fibonacci shifts has least linear dimension
+    nine
+  type: other
+  id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/ede20e6a9c08dd05a027da039ea859802c85f6d4/results/fibonacci-nine
+  authors:
+  - Ranbaixin
+  relationship: adapts
+  note: The seventeen prior modules include the zero-extended construction and nine-dimensional
+    lower bound over the nonnegative integers. The new proof handles free invalid
+    shifts and integral inverses for both ring bounds.
+- title: Common suffixes and the exact state complexity of Fibonacci shifts
+  type: other
+  id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/39effc94c79cf8218fb2514ee0cf3827a934e4cc/results/fibonacci-msd
+  authors:
+  - Ranbaixin
+  relationship: adapts
+  note: The original fifteen modules establish the state minima and counter recurrences.
+    They are included unchanged.
+- title: Exact msd-first state complexity of shifts of the Fibonacci word
+  type: other
+  id: https://lean.up.railway.app/papers/fib-shift-msd-v1.pdf
+  authors:
+  - Korea Superintelligence Labs
+  relationship: background
+  note: Definition 2.1 sets the position convention. Section 8, Question 3 asks for
+    regularity. The question does not specify a least dimension.
+- title: State Complexity of Shifts of the Fibonacci Word
+  type: other
+  id: https://arxiv.org/abs/2603.18858v1
+  relationship: background
+  note: Section 4 gives the interval method for an upper bound.
+  authors:
+  - Delaram Moradi
+  - Pierre Popoli
+  - Jeffrey Shallit
+  - Ingrid Vukusic
+- title: 'Decision Algorithms for Fibonacci-Automatic Words, III: Enumeration and
+    Abelian Properties'
+  type: other
+  id: https://cs.uwaterloo.ca/~shallit/Papers/part3.pdf
+  authors:
+  - Chen Fei Du
+  - Hamoon Mousavi
+  - Luke Schaeffer
+  - Jeffrey Shallit
+  relationship: background
+  note: Page 2 defines the all-word series with zero on invalid inputs.
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI GPT-6 family
+    framework: OpenAI Codex
+    prompting_notes: Codex developed proofs, checked the two finite Hankel blocks
+      and prepared this package. DeepSeek Flash and MiMo assisted earlier work in
+      the wider project. No model output is a proof premise.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex
+  notes: Codex checked the mathematical definitions and proof inputs. Kernel checks
+    are independent of model assessments. No external peer review is claimed.
+fidelity:
+  divergences: Words are stored units first and read in reverse list order. Position
+    inputs are constrained only when legal. The two conventions for invalid shift
+    words are separate. The integer state minimum is taken before casting.
+status:
+  notes: Three comparison targets, each with attainability and a lower bound. No priority
+    claim.
+related_formalizations:
+- id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/ede20e6a9c08dd05a027da039ea859802c85f6d4/results/fibonacci-nine
+  relationship: builds-on
+  note: The seventeen prior modules include the zero-extended construction and nine-dimensional
+    lower bound over the nonnegative integers. The new proof handles free invalid
+    shifts and integral inverses for both ring bounds.
+- id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/39effc94c79cf8218fb2514ee0cf3827a934e4cc/results/fibonacci-msd
+  relationship: builds-on
+  note: The original fifteen modules establish the state minima and counter recurrences.
+    They are included unchanged.

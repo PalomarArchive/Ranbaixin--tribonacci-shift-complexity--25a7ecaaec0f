@@ -1,0 +1,10 @@
+import OverRing
+open FibShift.Over
+example (R : Type*) [CommRing R] [Nontrivial R] : IsLeast (ZeroDimensions R) 8 := by
+  exact minimal_zero R
+example (R : Type*) [CommRing R] [Nontrivial R] : IsLeast (LegalDimensions R) 5 := by
+  exact minimal_legal R
+
+open FibShift.LegalSeries
+example : IsLeast Dimensions 5 := by
+  exact minimal_dimension
