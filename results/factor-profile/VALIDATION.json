@@ -1,0 +1,37 @@
+{
+  "audit": [
+    "'FactorBound.factor_upper' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "checks": [
+    "Lean 4.35.0",
+    "leanchecker",
+    "Comparator",
+    "Lean default kernel",
+    "con-ron --verified",
+    "NanoDa"
+  ],
+  "comparison_log_sha256": "5965c0770f399f257bcf46dcf56ccaac569dd55b69c97f33936a78b49067256d",
+  "con_ron_declarations": 2906,
+  "local_receipt_sha256": "600219189c7b7fe0c702e4321fb7d6643cf2c3479120a829f69fd69ad3656730",
+  "negative": "Replacing 2 <= k by 1 <= k fails type checking.",
+  "proof_inputs": {
+    "CarryStep.lean": "1a6384c1f745ebfd35c4d5c1d5b22a7fd0daacbb011a6c61b11f892da4de7edb",
+    "Challenge.lean": "eb8bd425f5bd0cc1143f39f200ab85d5486953030095e13fb862e6dca4c3d723",
+    "Input.lean": "df1de4f4be3b5e94bb5b66e9053fa5fed43df34f6998dfd77857e28cc602d113",
+    "Profile.lean": "6606c4f9433ca566b79f62a9fc4794d22dc9d5fc2bb5fea850988ea237dca6c0",
+    "Solution.lean": "d8d424017bef35e2eb5474efc9abc5b3e66af241ec02b6b7e41556e161a1e80c",
+    "comparator.json": "1a3e96038d3cf706704edb9e155a067cc8b85e2276bdf69a2d3542f3f4345c38",
+    "lake-manifest.json": "4433c10e8901ef58df7eebe3f65762ed5c4626362887e62655fe6e1cfdcb0061",
+    "lakefile.toml": "55394d89aaed347dbd5e8f8d37eea66fbfdb0df652bcd3290dae7da0f72647ef",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "replay": [
+    "Input",
+    "Profile",
+    "CarryStep",
+    "Solution"
+  ],
+  "roots": [
+    "FactorBound.factor_upper"
+  ]
+}

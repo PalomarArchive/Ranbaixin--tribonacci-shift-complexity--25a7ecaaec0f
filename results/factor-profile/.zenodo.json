@@ -1,0 +1,19 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Ranbaixin"
+    }
+  ],
+  "description": "For any base k at least two and any m-state generator on padded most-significant-digit-first input, a total automaton with m^4 (2m)^(8m) states tests equality of two factors on three synchronized tracks. It uses four partitions and four boundary states.",
+  "keywords": [
+    "Lean 4",
+    "automatic sequences",
+    "factor equality"
+  ],
+  "language": "eng",
+  "license": "mit",
+  "title": "A partition bound for factor equality in automatic sequences (Lean proofs)",
+  "upload_type": "software",
+  "version": "5.3.1-rc.8a105be5e5"
+}

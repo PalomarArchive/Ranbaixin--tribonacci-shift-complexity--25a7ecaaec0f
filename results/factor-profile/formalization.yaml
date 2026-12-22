@@ -1,0 +1,52 @@
+version: v0.4
+project:
+  name: A partition bound for factor equality in automatic sequences
+  description: For any base k at least two and any m-state generator on padded most-significant-digit-first
+    input, a total automaton with m^4 (2m)^(8m) states tests equality of two factors
+    on three synchronized tracks. It uses four partitions and four boundary states.
+  authors:
+  - Ranbaixin
+  responsible_maintainers:
+  - Ranbaixin
+  license: MIT
+classification:
+  arxiv:
+  - cs.FL
+  - math.CO
+  msc2020:
+  - 68Q45
+  - 68R15
+sources:
+- title: Complexity of Linear Subsequences of k-Automatic Sequences
+  type: other
+  id: https://arxiv.org/abs/2512.10017v5
+  relationship: adapts
+  note: We adapt the factor comparison problem in Section 6, Open Problem 3 to a partition
+    construction on synchronized, padded, most-significant-digit-first inputs. The
+    resulting upper estimate is asymptotically smaller than the one in the paper.
+    We do not establish optimality.
+  authors:
+  - Delaram Moradi
+  - Narad Rampersad
+  - Jeffrey Shallit
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI GPT-6 family
+    framework: OpenAI Codex
+    prompting_notes: Development of the proof, Lean files, finite checks, literature
+      comparison and manuscript. Historical DeepSeek and MiMo work in the wider project
+      was auxiliary. No outside model output is a proof premise.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex
+  notes: Separate Codex sessions checked the theorem statements, Lean evidence and
+    distribution files. Local kernel checks are independent of these assessments.
+    No peer review is claimed.
+fidelity:
+  divergences: Upper bound for the synchronized most-significant-digit-first convention.
+    No claim of optimality. The theorem does not address the cost of a logical interpretation.
+status:
+  notes: One compared theorem. The periodic family in the paper is separate.

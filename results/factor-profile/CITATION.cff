@@ -1,0 +1,11 @@
+title: A partition bound for factor equality in automatic sequences
+version: 5.3.1-rc.8a105be5e5
+authors:
+- family-names: Ranbaixin
+type: software
+license: MIT
+message: Please cite the software version and the accompanying paper separately.
+abstract: For any base k at least two and any m-state generator on padded most-significant-digit-first
+  input, a total automaton with m^4 (2m)^(8m) states tests equality of two factors
+  on three synchronized tracks. It uses four partitions and four boundary states.
+cff-version: 1.2.0

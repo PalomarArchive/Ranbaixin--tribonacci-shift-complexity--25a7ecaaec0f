@@ -1,0 +1,10 @@
+module
+import Solution
+open FactorBound
+example {k m : ℕ} (hk : 1 ≤ k) {A : Type}
+    (h : ℕ → A) (q : Fin m) (δ : Fin m → Fin k → Fin m) (τ : Fin m → A)
+    (H : Generates h q δ τ) :
+    let n := m^4 * (2*m)^(8*m)
+    ∃ (start : Fin n) (step : Fin n → Col k → Fin n) (out : Fin n → Bool),
+      ∀ w : List (Col k), out (w.foldl step start) = true ↔ equalAt h (w.foldl extend initial) := by
+  exact factor_upper hk h q δ τ H
