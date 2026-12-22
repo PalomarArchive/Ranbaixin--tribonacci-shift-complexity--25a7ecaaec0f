@@ -1,0 +1,14 @@
+title: Common suffixes and the exact state complexity of Fibonacci shifts
+version: 5.3.1-rc.6ce9554bc0
+authors:
+- family-names: Ranbaixin
+type: software
+license: MIT
+message: Please cite the software version and the accompanying paper separately.
+abstract: For a shift s at least two of length k, the minimum number of states on
+  most-significant-digit-first Zeckendorf inputs is k plus the least Fibonacci index
+  in F(k+2)-1-s, using k for zero deficit. Shifts zero and one need two and three
+  states. Two fixed ten-dimensional nonnegative integer matrices compute these minima
+  from the digits of the shift, including leading zeros. Requiring rejection of every
+  illegal input leaves the minima unchanged.
+cff-version: 1.2.0

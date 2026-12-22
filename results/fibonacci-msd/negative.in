@@ -1,0 +1,11 @@
+module
+
+public import Solution
+
+@[expose] public section
+open FibShift Nat
+example (s : ℕ) (hs : 1 ≤ s) :
+    let k := s.greatestFib - 1
+    let d := fib (k+2) - 1 - s
+    IsLeast {n : ℕ | ∃ A : Machine n, Generates A s}
+      (k + d.zeckendorf.getLast?.getD k) := exact_msd s hs

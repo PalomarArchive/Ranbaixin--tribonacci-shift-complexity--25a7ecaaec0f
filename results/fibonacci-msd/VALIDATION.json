@@ -1,0 +1,67 @@
+{
+  "audit": [
+    "'FibShift.exact_msd' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'FibShift.small_msd' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'FibShift.fibonacci_regular' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'FibShift.exact_domain' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'FibShift.morphic_word' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "checks": [
+    "Lean 4.35.0",
+    "leanchecker",
+    "Comparator",
+    "Lean default kernel",
+    "con-ron --verified",
+    "NanoDa"
+  ],
+  "comparison_log_sha256": "fd4562cf3bc549979ce8c87ba5440f9542684eb4e580b1a3aca092c3ad2448a7",
+  "con_ron_declarations": 14404,
+  "local_receipt_sha256": "ad60f3f9ca8f5dea11d12ed18411e688e3e7b407b8d70b0bc7946985e09eb7f1",
+  "negative": "Replacing 2 <= s by 1 <= s fails type checking. The small-shift theorem gives the actual value at 1.",
+  "proof_inputs": {
+    "Challenge.lean": "c2e5f63732ab105ea6d02123d2b112c980202f6bf924cbf2e9430a32dea7fa38",
+    "Conjecture.lean": "d20a3ba7cbf423513c146725ae7cd4cbc15fe27dd9e81e47690cfb081e2d2934",
+    "Count.lean": "cf24c309785cf003934498d3e7aba1a4cbc2dcfe594efad9d8a525c0e9fdfd7b",
+    "Counters.lean": "cc8b6a7cf32be5037c064bc9a736b171844f0e73a5c9919f765a7aaf0770c7e5",
+    "Digits.lean": "696bbe7d2c3a4c381fecba55636a91d38b43c2caf73e75f6541d6bf75c0d7a4b",
+    "Formula.lean": "5f3fc7d982e02dd5d21b289cba1927ca3b33da014e34b04ca24f73274aafd44c",
+    "Jump.lean": "0fae137b95329095ff1f3530e94d1c84f97f87ae99949ad0b3e48c2114935583",
+    "Linear.lean": "4d3badb88b6c61f81a36dfa2fa158c0d07d75f050e4ac2748c7a24767f7b842c",
+    "Lower.lean": "121248ea2d428c39f70011e2645c57fb24572ce21a175eeeba3b1e9582300d8b",
+    "Minimal.lean": "5c213b0b4a90a42d4469b6a379095509f829bb64b811f8a3c53d4afa6466c52f",
+    "Parity.lean": "4cc8896fbaf5143d89db589c23d7b94ac9cb2c18314d68a1122280776c9a9ffe",
+    "Reach.lean": "293958cf2b848b540844904c8f3af97e10b01364708c28ab15ef8cdfca715806",
+    "Rotation.lean": "ba20a82431002f32085fccfe26633b3effbbcf6439c6aaeb3eb952bf7a9ba5df",
+    "Separation.lean": "57a9779452f0c5ed334157f2fedb1068493ddfd7fed7f30674ae6cc3c261c70a",
+    "Small.lean": "b1b3090d950bc349f43f9f8705626a1a339fba13ed6c7f9dd80f3fc1ed26bf40",
+    "Solution.lean": "064098738f1eb68c25f8cfde803e4332148db13bcdfe25c6aedb1c544358cb39",
+    "comparator.json": "a90cdd5820630c751bd9e187103ea33f9877dcde2955c30a99d5e2148c08b10f",
+    "lake-manifest.json": "b9a9ab23c4f81cade20d29054fab4328e483e28622187475b0246e0e66be8b65",
+    "lakefile.toml": "98f02026d332603d788b3f7d693cf5e57bf621ecde631410861fe2c098ca4204",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "replay": [
+    "Digits",
+    "Rotation",
+    "Separation",
+    "Lower",
+    "Reach",
+    "Minimal",
+    "Count",
+    "Jump",
+    "Formula",
+    "Conjecture",
+    "Small",
+    "Parity",
+    "Counters",
+    "Linear",
+    "Solution"
+  ],
+  "roots": [
+    "FibShift.exact_msd",
+    "FibShift.small_msd",
+    "FibShift.fibonacci_regular",
+    "FibShift.exact_domain",
+    "FibShift.morphic_word"
+  ]
+}
