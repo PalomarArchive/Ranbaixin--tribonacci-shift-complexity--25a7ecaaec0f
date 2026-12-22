@@ -1,0 +1,4 @@
+import Hankel
+open FibShift.ZeroExtension
+example : IsLeast Dimensions 8 := by
+  exact minimal_dimension

@@ -1,0 +1,12 @@
+{
+  "challenge_module": "HankelChallenge",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solution_module": "Hankel",
+  "theorem_names": [
+    "FibShift.ZeroExtension.minimal_dimension"
+  ]
+}

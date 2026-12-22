@@ -1,0 +1,86 @@
+version: v0.4
+project:
+  name: The zero-extended state complexity of Fibonacci shifts has least linear dimension
+    nine
+  description: A legal shift numeral is read most significant digit first, with arbitrary
+    leading zeros and the empty word allowed. Its value in this series is the minimum
+    state count of a partial output machine generating the shifted Fibonacci word
+    on all legal position numerals. The series assigns zero to every shift numeral
+    containing 11. Its least linear representation dimension over the nonnegative
+    integers is nine. The lower bound uses a nine by nine Hankel submatrix with a
+    verified right inverse modulo two.
+  authors:
+  - Ranbaixin
+  responsible_maintainers:
+  - Ranbaixin
+  license: MIT
+classification:
+  arxiv:
+  - cs.FL
+  - math.CO
+  msc2020:
+  - 68Q45
+  - 68R15
+sources:
+- title: Common suffixes and the exact state complexity of Fibonacci shifts
+  type: other
+  id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/39effc94c79cf8218fb2514ee0cf3827a934e4cc/results/fibonacci-msd
+  authors:
+  - Ranbaixin
+  relationship: adapts
+  note: The original fifteen solution modules are included unmodified. They establish
+    the minima and counter recurrences. ZeroDigits and Hankel prove the new exact
+    dimension with the additional illegal-shift convention.
+- title: Exact msd-first state complexity of shifts of the Fibonacci word
+  type: other
+  id: https://lean.up.railway.app/papers/fib-shift-msd-v1.pdf
+  authors:
+  - Korea Superintelligence Labs
+  relationship: background
+  note: Definition 2.1 sets the position convention. Section 8, Question 3 asks for
+    regularity. The question does not specify a least dimension.
+- title: State Complexity of Shifts of the Fibonacci Word
+  type: other
+  id: https://arxiv.org/abs/2603.18858v1
+  relationship: background
+  note: Section 4 gives the interval method for an upper bound.
+  authors:
+  - Delaram Moradi
+  - Pierre Popoli
+  - Jeffrey Shallit
+  - Ingrid Vukusic
+- title: 'Decision Algorithms for Fibonacci-Automatic Words, III: Enumeration and
+    Abelian Properties'
+  type: other
+  id: https://cs.uwaterloo.ca/~shallit/Papers/part3.pdf
+  authors:
+  - Chen Fei Du
+  - Hamoon Mousavi
+  - Luke Schaeffer
+  - Jeffrey Shallit
+  relationship: background
+  note: Page 2 defines the all-word series with zero on invalid inputs.
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI GPT-6 family
+    framework: OpenAI Codex
+    prompting_notes: Codex derived the recurrence and the finite lower-bound certificate,
+      wrote and tested the Lean proof and prepared these files. DeepSeek and MiMo
+      assisted earlier work in the wider project. No model output is a proof premise.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex
+  notes: Separate Codex sessions checked the theorem statements, Lean evidence and
+    distribution files. Local kernel checks are independent of these assessments.
+    No peer review is claimed.
+fidelity:
+  divergences: Words are stored units first. The position machine has no condition
+    on invalid positions. The linear representation reads shifts and must return zero
+    on every invalid shift string. No optimal dimension is asserted for the legal-only
+    series.
+status:
+  notes: One compared theorem. All its dependencies are proved locally or come from
+    the pinned Lean and Mathlib environment. No claim of priority.

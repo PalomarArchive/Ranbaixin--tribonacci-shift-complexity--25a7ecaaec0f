@@ -1,0 +1,71 @@
+{
+  "axioms": [
+    "'FibShift.ZeroExtension.minimal_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "checks": [
+    "clean build",
+    "leanchecker per module",
+    "Comparator",
+    "con-ron --verified",
+    "NanoDa",
+    "Lean kernel",
+    "axiom audit",
+    "changed signature rejected"
+  ],
+  "con_ron_declarations": 13784,
+  "local_receipt_sha256": "6bb7351dee9b4a681c2e0f77e1ca1eba8eb1ef96800c319996178de20ebcddea",
+  "modules": [
+    "Digits",
+    "Rotation",
+    "Separation",
+    "Lower",
+    "Reach",
+    "Minimal",
+    "Count",
+    "Jump",
+    "Formula",
+    "Conjecture",
+    "Small",
+    "Parity",
+    "Counters",
+    "Linear",
+    "Solution",
+    "ZeroDigits",
+    "Hankel"
+  ],
+  "negative": "The independent challenge requires a least dimension of nine. The negative test asks for eight with the same definitions.",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "proof_inputs": {
+    "Conjecture.lean": "d20a3ba7cbf423513c146725ae7cd4cbc15fe27dd9e81e47690cfb081e2d2934",
+    "Count.lean": "cf24c309785cf003934498d3e7aba1a4cbc2dcfe594efad9d8a525c0e9fdfd7b",
+    "Counters.lean": "cc8b6a7cf32be5037c064bc9a736b171844f0e73a5c9919f765a7aaf0770c7e5",
+    "Digits.lean": "696bbe7d2c3a4c381fecba55636a91d38b43c2caf73e75f6541d6bf75c0d7a4b",
+    "Formula.lean": "5f3fc7d982e02dd5d21b289cba1927ca3b33da014e34b04ca24f73274aafd44c",
+    "Hankel.lean": "008080d7256100f3793ed1e2ce7b9dfcedca1f017b6455cffcefd0c90a0f2191",
+    "HankelChallenge.lean": "7abc52928c4ff0674a069b9d24a136b32d4f0feb02c217f973d248286f31ab92",
+    "Jump.lean": "0fae137b95329095ff1f3530e94d1c84f97f87ae99949ad0b3e48c2114935583",
+    "Linear.lean": "4d3badb88b6c61f81a36dfa2fa158c0d07d75f050e4ac2748c7a24767f7b842c",
+    "Lower.lean": "121248ea2d428c39f70011e2645c57fb24572ce21a175eeeba3b1e9582300d8b",
+    "Minimal.lean": "5c213b0b4a90a42d4469b6a379095509f829bb64b811f8a3c53d4afa6466c52f",
+    "Parity.lean": "4cc8896fbaf5143d89db589c23d7b94ac9cb2c18314d68a1122280776c9a9ffe",
+    "Reach.lean": "293958cf2b848b540844904c8f3af97e10b01364708c28ab15ef8cdfca715806",
+    "Rotation.lean": "ba20a82431002f32085fccfe26633b3effbbcf6439c6aaeb3eb952bf7a9ba5df",
+    "Separation.lean": "57a9779452f0c5ed334157f2fedb1068493ddfd7fed7f30674ae6cc3c261c70a",
+    "Small.lean": "b1b3090d950bc349f43f9f8705626a1a339fba13ed6c7f9dd80f3fc1ed26bf40",
+    "Solution.lean": "064098738f1eb68c25f8cfde803e4332148db13bcdfe25c6aedb1c544358cb39",
+    "ZeroDigits.lean": "b9c9f7f682156795133ee8bb47da3612a5803c40a68b483db8be06511265e709",
+    "comparator.json": "238823b6e3e138025f583fe8cd52d6ba438285b4ecc649450d2e121678b4834b",
+    "lake-manifest.json": "b9a9ab23c4f81cade20d29054fab4328e483e28622187475b0246e0e66be8b65",
+    "lakefile.toml": "39918d341f72e9afe98e5237e0bca162d5fc16302073e5839600f241e0b0ecad",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "proof_inputs_sha256": "61df1cf46ead3758764085d93c9483aa6f0fed243f28e408c04e1168adeab287",
+  "roots": [
+    "FibShift.ZeroExtension.minimal_dimension"
+  ],
+  "scope": "A legal shift numeral is read most significant digit first, with arbitrary leading zeros and the empty word allowed. Its value in this series is the minimum state count of a partial output machine generating the shifted Fibonacci word on all legal position numerals. The series assigns zero to every shift numeral containing 11. Its least linear representation dimension over the nonnegative integers is nine. The lower bound uses a nine by nine Hankel submatrix with a verified right inverse modulo two."
+}

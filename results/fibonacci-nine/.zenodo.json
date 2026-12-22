@@ -1,0 +1,26 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Ranbaixin"
+    }
+  ],
+  "description": "A legal shift numeral is read most significant digit first, with arbitrary leading zeros and the empty word allowed. Its value in this series is the minimum state count of a partial output machine generating the shifted Fibonacci word on all legal position numerals. The series assigns zero to every shift numeral containing 11. Its least linear representation dimension over the nonnegative integers is nine. The lower bound uses a nine by nine Hankel submatrix with a verified right inverse modulo two.",
+  "keywords": [
+    "Lean 4",
+    "discrete mathematics",
+    "formal verification"
+  ],
+  "language": "eng",
+  "license": "mit",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/39effc94c79cf8218fb2514ee0cf3827a934e4cc/results/fibonacci-msd",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    }
+  ],
+  "title": "The zero-extended state complexity of Fibonacci shifts has least linear dimension nine",
+  "upload_type": "software",
+  "version": "5.3.4-rc.ec0e63518a"
+}
