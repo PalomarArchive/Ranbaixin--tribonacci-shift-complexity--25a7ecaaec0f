@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+type: software
+message: Please cite this version using its title, author and version.
+title: State lower bounds for positive shifts of d-bonacci words
+abstract: For d ≥ 2 and cut(k) equal to the sum of the first k positional weights,
+  shift s > cut(k) of the d-bonacci word requires at least d+(d-1)(k+1) states. This
+  also holds when 2^k ≤ s. At d=2 the latter gives k+3. The forbidden run consists
+  of d ones. Numerals are binary, most significant digit first. The empty word and
+  leading zeros are allowed. Inputs with a forbidden run of ones have undefined output.
+  Counts exclude any rejecting sink.
+version: 5.2.0-rc.b4439a44cf
+authors:
+- family-names: Ranbaixin
+license: MIT
+keywords:
+- Lean 4
+- discrete mathematics
+- formal verification
+references:
+- type: software
+  title: Source development for State lower bounds for positive shifts of d-bonacci
+    words
+  url: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/799bb94c8b328742e587af421b0512d4c7c12bcc
+  authors:
+  - family-names: Ranbaixin

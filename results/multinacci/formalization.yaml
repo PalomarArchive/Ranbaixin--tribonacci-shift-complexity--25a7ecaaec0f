@@ -1,0 +1,64 @@
+version: v0.4
+project:
+  name: State lower bounds for positive shifts of d-bonacci words
+  description: For d ≥ 2 and cut(k) equal to the sum of the first k positional weights,
+    shift s > cut(k) of the d-bonacci word requires at least d+(d-1)(k+1) states.
+    This also holds when 2^k ≤ s. At d=2 the latter gives k+3. The forbidden run consists
+    of d ones. Numerals are binary, most significant digit first. The empty word and
+    leading zeros are allowed. Inputs with a forbidden run of ones have undefined
+    output. Counts exclude any rejecting sink.
+  authors:
+  - Ranbaixin
+  responsible_maintainers:
+  - Ranbaixin
+  license: MIT
+classification:
+  arxiv:
+  - cs.FL
+  - math.CO
+  msc2020:
+  - 68Q45
+  - 68R15
+sources:
+- title: Prior Lean development for State lower bounds for positive shifts of d-bonacci
+    words
+  type: other
+  relationship: adapts
+  id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/799bb94c8b328742e587af421b0512d4c7c12bcc
+  authors:
+  - Ranbaixin
+  note: This standalone comparison project includes the substantive proofs. Its challenge
+    states the indicated results independently.
+- title: Exact minimal automata for shifted Tribonacci words
+  type: other
+  authors:
+  - Zixuan He
+  relationship: background
+  id: https://doi.org/10.5281/zenodo.25035456
+  note: Public DataCite description only. No priority claim.
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI GPT-6 family
+    framework: OpenAI Codex
+    prompting_notes: Mathematical derivations, formal verification and reproducible
+      finite certificates.
+  - method: agent
+    models:
+    - DeepSeek Flash
+    - MiMo V2.6 Flash
+    - MiMo V2.6 Pro
+    prompting_notes: Earlier project-level mathematical investigations and checks.
+      No model output is an axiom.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex
+  notes: Independent Codex checks and local kernel replay. No human peer review is
+    claimed.
+fidelity:
+  divergences: The d=3 specialization overlaps the Tribonacci bound.
+status:
+  notes: Compared roots are listed in comparator.json. This project includes the substantive
+    Lean development.

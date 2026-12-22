@@ -1,0 +1,26 @@
+{
+  "checks": [
+    "Lean compilation and replay",
+    "Comparator",
+    "Lean default kernel",
+    "con-ron --verified",
+    "NanoDa",
+    "axiom audit",
+    "negative controls"
+  ],
+  "con_ron_declarations": 4373,
+  "negative_control_count": 6,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "proof_inputs_sha256": "b4439a44cfabfdc16dcbbf6fa73b0bb814d344904566d49dfc17e103273fc715",
+  "roots": [
+    "Multinacci.logarithmic",
+    "Multinacci.lower",
+    "Multinacci.fibonacci"
+  ],
+  "scope": "For d ≥ 2 and cut(k) equal to the sum of the first k positional weights, shift s > cut(k) of the d-bonacci word requires at least d+(d-1)(k+1) states. This also holds when 2^k ≤ s. At d=2 the latter gives k+3. The forbidden run consists of d ones. Numerals are binary, most significant digit first. The empty word and leading zeros are allowed. Inputs with a forbidden run of ones have undefined output. Counts exclude any rejecting sink.",
+  "scope_note": "Checks cover the proof inputs and listed declarations. Prior byte-identical proofs reuse existing evidence. No official registry outcome is implied."
+}
