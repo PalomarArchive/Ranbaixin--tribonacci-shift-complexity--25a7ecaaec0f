@@ -1,0 +1,13 @@
+{
+  "challenge_module": "ChallengeDraft",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solution_module": "ExactPower",
+  "theorem_names": [
+    "MarkerExact.lower",
+    "MarkerExact.attain"
+  ]
+}

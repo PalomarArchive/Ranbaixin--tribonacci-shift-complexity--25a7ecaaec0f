@@ -1,0 +1,27 @@
+import ExactPower
+
+namespace MarkerExact
+open FactorBound FactorBound.PowerTests
+
+example (k s : ℕ) (hk : 2 ≤ k) (r : ℕ)
+    (start : Fin r) (f : Fin r → Col k → Option (Fin r)) (out : Fin r → Bool)
+    (correct : ∀ w, accepts start f out w ↔
+      equalAt (mark (k^s)) (w.foldl extend FactorBound.initial)) :
+    sixTimes k s ≤ 5 * (r : ℤ) :=
+  lower k s hk r start f out correct
+
+example (k s : ℕ) (hk : 2 ≤ k) :
+    ∃ (r : ℕ) (start : Fin r) (step : Fin r → Col k → Fin r) (out : Fin r → Bool),
+      6 * (r : ℤ) = sixTimes k s + 1 ∧
+      ∀ w : List (Col k), out (w.foldl step start) = true ↔
+        equalAt (mark (k^s)) (w.foldl extend FactorBound.initial) :=
+  attain k s hk
+
+example (k s : ℕ) (hk : 2 ≤ k) :
+    ∃ (r : ℕ) (start : Fin r) (step : Fin r → Col k → Fin r) (out : Fin r → Bool),
+      6 * (r : ℤ) = sixTimes k s ∧
+      ∀ w : List (Col k), out (w.foldl step start) = true ↔
+        equalAt (mark (k^(s+1))) (w.foldl extend FactorBound.initial) :=
+  attain k s hk
+
+end MarkerExact

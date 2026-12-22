@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+type: software
+message: Please cite this version using its title, author and version.
+title: Exact state counts for factor equality in a periodic sequence
+abstract: For each base k >= 2 and exponent s >= 0, mark the nonnegative multiples
+  of k^s. An explicit function of k and s gives six times the minimum number of states
+  for comparing two factors. It is eventually quartic in s with leading coefficient
+  2, with separate formulas for base 2, base 3 and all larger bases. A partial deterministic
+  comparator needs at least the stated minimum. A total deterministic comparator attains
+  it. The three input tracks admit arbitrary common widths and leading zeros, including
+  the empty word.
+version: 5.5.0-rc.299004635d
+authors:
+- family-names: Ranbaixin
+license: MIT
+keywords:
+- Lean 4
+- discrete mathematics
+- formal verification
+references:
+- type: software
+  title: Quartic state complexity of factor equality for periodic markers
+  url: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/1095bb7069a5397af4f0d13ea0367c65e123e176/results/power-marker
+  authors:
+  - family-names: Ranbaixin

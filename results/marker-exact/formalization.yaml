@@ -1,0 +1,100 @@
+version: v0.4
+project:
+  name: Exact state counts for factor equality in a periodic sequence
+  description: For each base k >= 2 and exponent s >= 0, mark the nonnegative multiples
+    of k^s. An explicit function of k and s gives six times the minimum number of
+    states for comparing two factors. It is eventually quartic in s with leading coefficient
+    2, with separate formulas for base 2, base 3 and all larger bases. A partial deterministic
+    comparator needs at least the stated minimum. A total deterministic comparator
+    attains it. The three input tracks admit arbitrary common widths and leading zeros,
+    including the empty word.
+  authors:
+  - Ranbaixin
+  responsible_maintainers:
+  - Ranbaixin
+  license: MIT
+classification:
+  arxiv:
+  - cs.FL
+  - math.CO
+  msc2020:
+  - 68Q45
+  - 68R15
+sources:
+- title: Quartic state complexity of factor equality for periodic markers
+  id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/1095bb7069a5397af4f0d13ea0367c65e123e176/results/power-marker
+  type: other
+  authors:
+  - Ranbaixin
+  relationship: adapts
+  note: Six imported modules supply the input model, marker predicate, avoidance,
+    padded representations, completion and realization. The earlier order bounds alone
+    do not determine the exact state counts proved here.
+- title: Lower bounds for comparing factors of automatic sequences
+  id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/a1b3b43518e3854410e6395f62e6b143078d0b93/results/factor-lower
+  type: other
+  authors:
+  - Ranbaixin
+  relationship: adapts
+  note: Earlier reuse of the input convention, via the periodic marker project.
+- title: A partition bound for factor equality in automatic sequences
+  type: other
+  id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/d2c9dfe7c0ddcf791a863e443396fc201974911c/results/factor-profile
+  authors:
+  - Ranbaixin
+  relationship: adapts
+  note: Original input convention. Its general upper bound is separate.
+- title: Complexity of Linear Subsequences of k-Automatic Sequences
+  type: other
+  id: https://arxiv.org/abs/2512.10017v5
+  relationship: background
+  note: Section 6, Open Problem 3 motivates the study of comparison automata. This
+    submission concerns one periodic family.
+  authors:
+  - Delaram Moradi
+  - Narad Rampersad
+  - Jeffrey Shallit
+- title: Minimal DFA for testing divisibility
+  authors:
+  - Boris Alexeev
+  type: article
+  id: https://arxiv.org/abs/cs/0309052
+  relationship: background
+  note: The generator minimum is known for divisibility by powers of the base. Here
+    the target counts the states for the three-track comparison language.
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI GPT-6 family
+    framework: OpenAI Codex
+    prompting_notes: OpenAI Codex helped derive the arguments, write Lean proofs,
+      run checks, compare sources and prepare this distribution. DeepSeek Flash and
+      MiMo assisted earlier work in the wider project. Model outputs supply no axioms.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex
+  notes: Codex checked the statements and local validation evidence. Kernel checks
+    are independent of these assessments. No external peer review is claimed.
+fidelity:
+  divergences: Starts are indexed from zero. The input gives two starts and a common
+    length, read in parallel with most significant digits first. A missing transition
+    rejects. The claimed count is multiplied by six on both sides using integers.
+    There is a separate branch for each small exception.
+status:
+  notes: The two targets determine the exact minimum for this marker family only.
+    All finite graph and polynomial witnesses are checked inside Lean. No claim is
+    made about the worst case for arbitrary automatic sequences.
+related_formalizations:
+- id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/1095bb7069a5397af4f0d13ea0367c65e123e176/results/power-marker
+  relationship: builds-on
+  note: Six imported modules supply the input model, marker predicate, avoidance,
+    padded representations, completion and realization. The earlier order bounds alone
+    do not determine the exact state counts proved here.
+- id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/a1b3b43518e3854410e6395f62e6b143078d0b93/results/factor-lower
+  relationship: builds-on
+  note: Earlier reuse of the input convention, via the periodic marker project.
+- id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/d2c9dfe7c0ddcf791a863e443396fc201974911c/results/factor-profile
+  relationship: builds-on
+  note: Original input convention. Its general upper bound is separate.

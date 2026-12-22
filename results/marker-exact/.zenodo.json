@@ -1,0 +1,26 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Ranbaixin"
+    }
+  ],
+  "description": "For each base k >= 2 and exponent s >= 0, mark the nonnegative multiples of k^s. An explicit function of k and s gives six times the minimum number of states for comparing two factors. It is eventually quartic in s with leading coefficient 2, with separate formulas for base 2, base 3 and all larger bases. A partial deterministic comparator needs at least the stated minimum. A total deterministic comparator attains it. The three input tracks admit arbitrary common widths and leading zeros, including the empty word.",
+  "keywords": [
+    "Lean 4",
+    "discrete mathematics",
+    "formal verification"
+  ],
+  "language": "eng",
+  "license": "mit",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/1095bb7069a5397af4f0d13ea0367c65e123e176/results/power-marker",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    }
+  ],
+  "title": "Exact state counts for factor equality in a periodic sequence",
+  "upload_type": "software",
+  "version": "5.5.0-rc.299004635d"
+}
