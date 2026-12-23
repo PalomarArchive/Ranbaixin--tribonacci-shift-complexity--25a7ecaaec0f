@@ -1,0 +1,41 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Ranbaixin"
+    }
+  ],
+  "description": "For a finite alphabet with uniform substitution and letter coding, compute the least onset and positive period of the sequence of equality relations on coded blocks. The solver uses Boolean relation powers, descending divisor tests and a backwards scan. Its output classifies every repetition and sums to the number of distinct relations. With M=binom(n,2) and T=max(1,n-2) M, at most T+M(M+1)/2 layer comparisons suffice, with layer indices at most T+M!. A separate prime-divisor criterion certifies any proposed pair.",
+  "keywords": [
+    "Lean 4",
+    "discrete mathematics",
+    "formal verification"
+  ],
+  "language": "eng",
+  "license": "mit",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/bb3c480ec7606e548749d6b504dcf32879a9cf41/results/layer-cycles",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://doi.org/10.1142/S0129054109006966",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/S0166-218X(99)00174-2",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.laa.2005.09.009",
+      "relation": "references",
+      "resource_type": "publication"
+    }
+  ],
+  "title": "Computing the exact orbit of coded block relations",
+  "upload_type": "software",
+  "version": "5.5.0-rc.aeb5c3d0eb"
+}

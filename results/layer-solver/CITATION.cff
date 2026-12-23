@@ -1,0 +1,60 @@
+cff-version: 1.2.0
+type: software
+message: Please cite this version using its title, author and version.
+title: Computing the exact orbit of coded block relations
+abstract: For a finite alphabet with uniform substitution and letter coding, compute
+  the least onset and positive period of the sequence of equality relations on coded
+  blocks. The solver uses Boolean relation powers, descending divisor tests and a
+  backwards scan. Its output classifies every repetition and sums to the number of
+  distinct relations. With M=binom(n,2) and T=max(1,n-2) M, at most T+M(M+1)/2 layer
+  comparisons suffice, with layer indices at most T+M!. A separate prime-divisor criterion
+  certifies any proposed pair.
+version: 5.5.0-rc.aeb5c3d0eb
+authors:
+- family-names: Ranbaixin
+license: MIT
+keywords:
+- Lean 4
+- discrete mathematics
+- formal verification
+references:
+- type: software
+  title: Repeated relations and permutation periods of uniform substitutions
+  url: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/bb3c480ec7606e548749d6b504dcf32879a9cf41/results/layer-cycles
+  authors:
+  - family-names: Ranbaixin
+- type: article
+  title: On Uniformly Recurrent Morphic Sequences
+  url: https://doi.org/10.1142/S0129054109006966
+  authors:
+  - family-names: Nicolas
+    given-names: François
+  - family-names: Pritykin
+    given-names: Yuri
+  journal: International Journal of Foundations of Computer Science
+  year: 2009
+  volume: 20
+  start: 919
+  end: 940
+- type: article
+  title: Computing orbit period in max–min algebra
+  url: https://doi.org/10.1016/S0166-218X(99)00174-2
+  authors:
+  - family-names: Gavalec
+    given-names: Martin
+  journal: Discrete Applied Mathematics
+  year: 2000
+  volume: 100
+  start: 49
+  end: 65
+- type: article
+  title: Orbits in max–min algebra
+  url: https://doi.org/10.1016/j.laa.2005.09.009
+  authors:
+  - family-names: Semančíková
+    given-names: Blanka
+  journal: Linear Algebra and its Applications
+  year: 2006
+  volume: 414
+  start: 38
+  end: 63

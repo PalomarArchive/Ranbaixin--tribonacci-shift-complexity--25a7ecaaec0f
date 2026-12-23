@@ -1,0 +1,137 @@
+version: v0.4
+project:
+  name: Computing the exact orbit of coded block relations
+  description: For a finite alphabet with uniform substitution and letter coding,
+    compute the least onset and positive period of the sequence of equality relations
+    on coded blocks. The solver uses Boolean relation powers, descending divisor tests
+    and a backwards scan. Its output classifies every repetition and sums to the number
+    of distinct relations. With M=binom(n,2) and T=max(1,n-2) M, at most T+M(M+1)/2
+    layer comparisons suffice, with layer indices at most T+M!. A separate prime-divisor
+    criterion certifies any proposed pair.
+  authors:
+  - Ranbaixin
+  responsible_maintainers:
+  - Ranbaixin
+  license: MIT
+classification:
+  arxiv:
+  - cs.FL
+  - math.CO
+  msc2020:
+  - 68R15
+  - 68Q45
+sources:
+- title: Repeated relations and permutation periods of uniform substitutions
+  type: other
+  id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/bb3c480ec7606e548749d6b504dcf32879a9cf41/results/layer-cycles
+  authors:
+  - Ranbaixin
+  relationship: background
+  note: The first sixteen modules are unchanged. NP13.classify supplies the repetition
+    theorem and the two finite bounds.
+- title: A sharp onset bound for exact-length state equivalence
+  type: other
+  id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/edad72c6d96748c20bcfbf9d4a62a8b392b51028/results/edge-periods
+  authors:
+  - Ranbaixin
+  relationship: background
+  note: PairTools adapts finite counting arguments from EdgeRows and Counting. No
+    special edge hypothesis is required.
+- title: Mathlib, cardinality of finite sets
+  type: other
+  id: https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/Data/Finset/Card.lean
+  authors:
+  - Leonardo de Moura
+  - Jeremy Avigad
+  relationship: background
+  note: Finset.card_image_iff bounds the number of strict coarsenings of the partitions
+    of test profiles.
+- title: Mathlib, pigeonhole principle
+  type: other
+  id: https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/Data/Fintype/Pigeonhole.lean
+  authors:
+  - Mario Carneiro
+  relationship: background
+  note: Finite.exists_ne_map_eq_of_infinite gives a repetition along multiples of
+    a return length.
+- title: Mathlib, cycle type of a permutation
+  type: other
+  id: https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/GroupTheory/Perm/Cycle/Type.lean
+  authors:
+  - Thomas Browning
+  relationship: background
+  note: Equiv.Perm.lcm_cycleType identifies the lcm of cycle lengths with the permutation
+    order.
+- title: On Uniformly Recurrent Morphic Sequences
+  type: paper
+  id: https://doi.org/10.1142/S0129054109006966
+  authors:
+  - François Nicolas
+  - Yuri Pritykin
+  relationship: background
+  note: Section 4.1, Lemmas 11 and 12, Question 13 and the proof of Theorem 19. The
+    relation, eventual periodicity and unordered-pair graph are prior work.
+- title: Computing orbit period in max–min algebra
+  type: paper
+  id: https://doi.org/10.1016/S0166-218X(99)00174-2
+  authors:
+  - Martin Gavalec
+  relationship: background
+  note: A polynomial algorithm for the period of an entire max-min vector orbit predates
+    this development.
+- title: Orbits in max–min algebra
+  type: paper
+  id: https://doi.org/10.1016/j.laa.2005.09.009
+  authors:
+  - Blanka Semančíková
+  relationship: background
+  note: The Boolean orbit of disagreement vectors is a special case of the max-min
+    orbit setting.
+- title: Computing the exact orbit of coded block relations
+  type: original-proof
+  relationship: other
+  note: A Lean implementation from explicit substitution rows, with comparison bounds
+    and a finite minimality criterion.
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI GPT-6 family
+    framework: OpenAI Codex
+    prompting_notes: OpenAI Codex developed the mathematics, formalized the proofs,
+      performed independent checks and prepared this submission. DeepSeek Flash and
+      MiMo assisted earlier work in the wider project only.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex
+  notes: Local Codex review and deterministic verification. See VALIDATION.json.
+fidelity:
+  divergences: The algorithm uses ordered pairs including the diagonal. The theorems
+    concern equality of all letter pairs at each level. They count comparisons of
+    whole relations. They give no benchmark or optimality result. Factoring a candidate
+    is outside the certificate theorem. No claim is made about extremal growth.
+status:
+  notes: Four new comparison roots. This joins a verified layer oracle to a finite
+    solver and proves the minimality test. No priority or peer review claim.
+related_formalizations:
+- id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/bb3c480ec7606e548749d6b504dcf32879a9cf41/results/layer-cycles
+  relationship: builds-on
+  note: The first sixteen modules are unchanged. NP13.classify supplies the repetition
+    theorem and the two finite bounds.
+- id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/edad72c6d96748c20bcfbf9d4a62a8b392b51028/results/edge-periods
+  relationship: builds-on
+  note: PairTools adapts finite counting arguments from EdgeRows and Counting. No
+    special edge hypothesis is required.
+- id: https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/Data/Finset/Card.lean
+  relationship: builds-on
+  note: Finset.card_image_iff bounds the number of strict coarsenings of the partitions
+    of test profiles.
+- id: https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/Data/Fintype/Pigeonhole.lean
+  relationship: builds-on
+  note: Finite.exists_ne_map_eq_of_infinite gives a repetition along multiples of
+    a return length.
+- id: https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/GroupTheory/Perm/Cycle/Type.lean
+  relationship: builds-on
+  note: Equiv.Perm.lcm_cycleType identifies the lcm of cycle lengths with the permutation
+    order.

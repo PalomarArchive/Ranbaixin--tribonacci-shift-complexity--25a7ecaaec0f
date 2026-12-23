@@ -1,0 +1,26 @@
+import LayerAlgorithm
+open NP13
+
+example {Q B : Type} [Fintype Q] [DecidableEq Q] [DecidableEq B]
+    {k : ℕ} (φ : Q → List Q) (u : ∀ x, (φ x).length = k) (h : Q → B)
+    (r : ℕ) (z : Q × Q) :
+    z ∈ measure φ u h r ↔ At φ h (r+1) z.1 z.2 := measure_spec φ u h r z
+
+example {Q B : Type} [Fintype Q] [DecidableEq Q] [DecidableEq B]
+    {k : ℕ} (φ : Q → List Q) (u : ∀ x, (φ x).length = k) (h : Q → B) :
+    let n := Fintype.card Q
+    let a := PeriodPeel.solve (n.choose 2) (max 1 (n-2) * n.choose 2) (equal φ u h)
+    a.1 ≤ max 1 (n-2) * n.choose 2 ∧ 0 < a.2 ∧
+    Nat.card (Set.range (At φ h)) = a.1 + a.2 + 1 ∧
+    ∀ i e : ℕ, 0 < e → (At φ h i = At φ h (i+e) ↔ a.1 ≤ i ∧ a.2 ∣ e) := analyse φ u h
+
+example (M T : ℕ) :
+    PeriodPeel.Queries T M.factorial 0 (PeriodPeel.solve M T) ∧
+    T + M.factorial < 2 ^ (max T (M*M) + 1) := query_bound M T
+
+example {Q B : Type} [Fintype Q] {k : ℕ} (φ : Q → List Q)
+    (u : ∀ x, (φ x).length = k) (h : Q → B) (s P : ℕ) :
+    (0 < P ∧ At φ h s = At φ h (s + P) ∧
+      (1 ≤ s → At φ h (s - 1) ≠ At φ h (s - 1 + P))) ↔
+    (0 < P ∧ ∀ i e : ℕ, 0 < e → (At φ h i = At φ h (i + e) ↔ s ≤ i ∧ P ∣ e)) :=
+  at_certificate_iff φ u h s P
